@@ -1,4 +1,4 @@
 Los elementos trabajados son los siguientes:
 
-- [Actores relevantes](actores-relevantes)
-- [Diagrama de contexto](diagrama-de-contexto)
+- [Actores relevantes](Actores-relevantes)
+- [Diagrama de contexto](Diagrama-de-contexto)
