@@ -1,1 +1,3 @@
-Welcome to the GRUPO03-2025-PROYINF wiki!
+Los elementos trabajados son los siguientes:
+
+- [Diagrama de contexto](diagrama-de-contexto)
