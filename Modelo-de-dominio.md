@@ -1,1 +1,1 @@
-![diagrama-de-dominio](https://github.com/user-attachments/assets/c57df647-2eba-420c-baa7-589c2a14dae1)
+![Modelo de dominio](https://github.com/user-attachments/assets/87460bdf-0368-4bb5-b00f-29abdd88a31a)
