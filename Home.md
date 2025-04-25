@@ -22,7 +22,7 @@ En esta wiki se encontrará toda la documentación relevante para entender, cont
   Capturas y documentación que respaldan la implementación inicial del sistema base.
 
 ### 🔹 Hito 2
-- 
+- [**Historias de Usuarios]
 
 ---
 
