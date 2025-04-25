@@ -1,7 +1,3 @@
-Los objetivos del proyecto llevado a cabo, son el desarrollar una plataforma web que resuelva la gestión y aplicación de ensayos PAES, permitiendo a docentes, alumnos y encargados el poder administrar los resultados de una manera eficiente y limpia al usuario. 
-Dentro de este, se despliegan objetivos específicos, como lo sería el implementar una interfaz web responsiva, también desarrollar un banco de preguntas junto a un módulo de creación de ensayos e integrar con API's educativas.
-Los criterios de éxito, van con realizar los objetivos específicos dentro del marco de tiempo acotado, cumpliendo con los lineamientos entregados en las distintas pautas.
-
 ## Objetivo General
 
 Desarrollar una plataforma web funcional que permita la creación, gestión y aplicación de evaluaciones tipo PAES, con categorización de contenidos, generación automatizada de formularios y autenticación mediante las API privadas de la institución solicitante.
