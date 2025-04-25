@@ -1,12 +1,3 @@
-https://github.com/sebadaba/GRUPO03-2025-PROYINF/wiki/
-
-Los elementos trabajados son los siguientes:
-
-- [Actores relevantes](Actores-relevantes)
-- [Diagrama de contexto](Diagrama-de-contexto)
-- [Modelo de dominio](Modelo-de-dominio)
-- [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
-
 # Plataforma Evaluaciones PAES — Wiki del Proyecto
 
 Este proyecto tiene como objetivo desarrollar una plataforma web que permita a instituciones educacionales crear, gestionar y aplicar evaluaciones tipo PAES de forma eficiente, dinámica y personalizable. La plataforma está pensada para facilitar la vida tanto a estudiantes como docentes, ofreciendo herramientas modernas y automatizadas, respaldadas por la infraestructura de la institución.
