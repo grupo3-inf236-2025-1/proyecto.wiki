@@ -21,6 +21,9 @@ En esta wiki se encontrará toda la documentación relevante para entender, cont
 - ✅ [**Evidencias del proyecto base**](https://github.com/sebadaba/GRUPO03-2025-PROYINF/wiki/Evidencias-del-proyecto-base)
   Capturas y documentación que respaldan la implementación inicial del sistema base.
 
+### 🔹 Hito 2
+- 
+
 ---
 
 ## Próximos pasos
