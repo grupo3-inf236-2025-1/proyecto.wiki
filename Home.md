@@ -12,6 +12,7 @@ En esta wiki se encontrará toda la documentación relevante para entender, cont
 
 - ✅ [**Objetivos y criterios de éxito**](https://github.com/sebadaba/GRUPO03-2025-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito)
   Definición clara de las metas del proyecto y cómo se evaluará su cumplimiento.
+
 - ✅ [**Actores relevantes y Diagrama de contexto**](https://github.com/sebadaba/GRUPO03-2025-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
   Representación del sistema y su interacción con los actores externos.
 
@@ -22,7 +23,8 @@ En esta wiki se encontrará toda la documentación relevante para entender, cont
   Capturas y documentación que respaldan la implementación inicial del sistema base.
 
 ### 🔹 Hito 2
-- [**Historias de Usuarios**]
+- [**Historias de Usuarios**](https://github.com/sebadaba/GRUPO03-2025-PROYINF/issues)
+
 - [**Diagramas de secuencia**](https://github.com/sebadaba/GRUPO03-2025-PROYINF/wiki/Diagramas-de-Secuencia)
 ---
 
