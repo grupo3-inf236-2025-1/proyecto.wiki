@@ -17,4 +17,13 @@ Escenario representado: El alumno inicia sesión con su cuenta institucional de 
 Diagrama de secuencia:
 
 ![image](https://github.com/user-attachments/assets/7cb20d65-8778-43f0-b226-156723b2340a)
+---
+## 3. HU: Visualizar historial de ensayos rendidos (Alumno)
+Historia de usuario: Como Alumno, quiero visualizar el historial de mis ensayos rendidos, para analizar mi progreso y desempeño académico, en búsqueda de poder mejorar mis resultados.
+
+Escenario representado: El alumno inicia sesión con su cuenta institucional de Google, accede a la sección de historial de ensayos, visualiza la lista de ensayos rendidos y puede consultar los detalles de cada uno.
+
+Diagrama de secuencia:
+
+![image](https://github.com/user-attachments/assets/af5f7977-3dfb-4435-9041-e1577827fce3)
 
