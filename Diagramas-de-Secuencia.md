@@ -1,6 +1,5 @@
----
-# Diagramas de Secuencia.
-## En esta sección se presentan tres diagramas de secuencia que representan escenarios clave del sistema, cada uno basado en una historia de usuario (HU) relevante para el proyecto.
+----
+### En esta sección se presentan tres diagramas de secuencia que representan escenarios clave del sistema, cada uno basado en una historia de usuario (HU) relevante para el proyecto.
 -----
 ## 1. HU: Generar Ensayo (Docente)
 Historia de usuario: Como Docente, quiero generar ensayos a partir del banco de preguntas, para evaluar el conocimiento de mis alumnos de forma personalizada.
