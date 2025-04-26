@@ -26,6 +26,8 @@ En esta wiki se encontrará toda la documentación relevante para entender, cont
 - [**Historias de Usuarios**](https://github.com/sebadaba/GRUPO03-2025-PROYINF/issues)
 
 - [**Diagramas de secuencia**](https://github.com/sebadaba/GRUPO03-2025-PROYINF/wiki/Diagramas-de-Secuencia)
+
+- [**Correcciones Hito 1**]
 ---
 
 ## Próximos pasos
