@@ -23,7 +23,7 @@ En esta wiki se encontrará toda la documentación relevante para entender, cont
 
 ### 🔹 Hito 2
 - [**Historias de Usuarios**]
-
+- [**Diagramas de secuencia**](https://github.com/sebadaba/GRUPO03-2025-PROYINF/wiki/Diagramas-de-Secuencia)
 ---
 
 ## Próximos pasos
